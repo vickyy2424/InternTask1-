@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page + Contact Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo">MainCrafts</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <h1>Welcome to Our Landing Page</h1>
+    <p>We build modern websites and full-stack applications.</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        Contact Us
+    </button>
+</section>
+
+<!-- Features Section -->
+<section class="features" id="features">
+    <h2>Why Choose Us?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Modern Design</h3>
+            <p>Clean UI and responsive layouts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fast Backend</h3>
+            <p>Spring Boot based APIs for performance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Full Stack</h3>
+            <p>Frontend + Backend connected perfectly.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Form -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form action="http://localhost:8080/contact" method="post" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+
+        <input type="email" name="email" placeholder="Your Email" required />
+
+        <textarea name="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 MainCrafts Internship Task 1 | Landing Page + Contact Form</p>
+</footer>
+
+</body>
+</html>
